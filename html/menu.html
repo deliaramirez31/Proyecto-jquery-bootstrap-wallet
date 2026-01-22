@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Site</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+
+</head>
+
+<body class="bg-info">
+    <section>
+        <div class="container">
+            <h1 class="mt-3">Transferencias</h1>
+            <div class="col-md-6">
+                <label for="amount">Monto: </label>
+                <input type="number" id="amount">
+                <button id="depositBtn" class="btn btn-primary mt-3">Depositar</button>
+                <button id="retirarBtn" class="btn btn-primary mt-3">Retirar</button>
+            </div>
+            <div class="col-md-6">
+                <h2 class="mt-3">Balance: </h2>
+                <p id="valor" class="mt-4"></p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mt-5">
+            <h1>Últimos Movimientos</h1>
+            <table class="table tablaMovimientos">
+                <thead>
+                    <tr>
+                        <th>Detalle</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Compra en línea</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <td>Depósito</td>
+                        <td>100</td>
+                    </tr>
+                    <tr>
+                        <td>Transferencia recibida</td>
+                        <td>75</td>
+                    </tr>
+                    <tr>
+                        <td>Compra en línea</td>
+                        <td>5550</td>
+                    </tr>
+                    <tr>
+                        <td>Depósito misma cuenta</td>
+                        <td>10500</td>
+                    </tr>
+                    <tr>
+                        <td>Transferencia recibida</td>
+                        <td>7575</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="contactos.html" class="btn btn-secondary">Contactos</a>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="../js/menu.js"></script>
+</body>
+
+</html>
